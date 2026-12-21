@@ -1,13 +1,11 @@
 # Changelog
 
-## Version v2.2.70 (2026-12-21)
+## Version v2.2.71 (2026-12-21)
 
-- Merge pull request #50 from hackvertor/master
+- Bump version to v2.2.71
+- Add v2.2.71 changes to the What's new tab
+- Register Multi Encoder variants as an Intruder payload generator
 - Update CHANGELOG.md for v2.2.70
-- Bump version to v2.2.70
-- Add v2.2.70 changes to the What's new tab
-- Move smart paste to Ctrl+Alt+P
-- Update BappManifest.bmf
 
 ## Version v2.2.70 (2026-12-17)
 
