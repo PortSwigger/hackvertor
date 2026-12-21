@@ -2,6 +2,17 @@
 
 ## Version v2.2.71 (2026-12-21)
 
+- Merge pull request #51 from hackvertor/master
+- Merge branch 'master' into master
+- Update CHANGELOG.md for v2.2.71
+- Bump version to v2.2.71
+- Add v2.2.71 changes to the What's new tab
+- Register Multi Encoder variants as an Intruder payload generator
+- Update BappManifest.bmf
+- Update CHANGELOG.md for v2.2.70
+
+## Version v2.2.71 (2026-12-21)
+
 - Bump version to v2.2.71
 - Add v2.2.71 changes to the What's new tab
 - Register Multi Encoder variants as an Intruder payload generator
