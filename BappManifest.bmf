@@ -2,8 +2,8 @@ Uuid: 65033cbd2c344fbabe57ac060b5dd100
 ExtensionType: 1
 Name: Hackvertor
 RepoName: hackvertor
-ScreenVersion: 2.2.70
-SerialVersion: 69
+ScreenVersion: 2.2.71
+SerialVersion: 70
 MinPlatformVersion: 28
 ProOnly: False
 Author: Gareth Heyes, PortSwigger
